@@ -1,5 +1,3 @@
-# Como ejecutar CheevosFilter paso a paso
-
 ## Descargar el codigo de github
 Primero descargar el codigo y recuerda tambien bajar el (RALibretro)[https://github.com/RetroAchievements/RALibretro/], para este ejemplo usare **RAHasher-x64-Linux-1.6.1.zip**
 
